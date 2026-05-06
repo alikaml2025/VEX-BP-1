@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="imgui-docking\imgui.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui-docking\imgui_demo.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui-docking\imgui_draw.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui-docking\imgui_impl_dx9.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui-docking\imgui_impl_win32.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui-docking\imgui_widgets.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="mem.cpp" />
+    <ClCompile Include="Discord.cpp" />
+    <ClCompile Include="mix\md5.cpp">
+      <Filter>mix</Filter>
+    </ClCompile>
+    <ClCompile Include="protect\protectmain.cpp">
+      <Filter>protect</Filter>
+    </ClCompile>
+    <ClCompile Include="DiscordSDK\src\connection_win.cpp">
+      <Filter>SDK</Filter>
+    </ClCompile>
+    <ClCompile Include="DiscordSDK\src\discord_register_win.cpp">
+      <Filter>SDK</Filter>
+    </ClCompile>
+    <ClCompile Include="DiscordSDK\src\discord_rpc.cpp">
+      <Filter>SDK</Filter>
+    </ClCompile>
+    <ClCompile Include="DiscordSDK\src\dllmain.cpp">
+      <Filter>SDK</Filter>
+    </ClCompile>
+    <ClCompile Include="DiscordSDK\src\rpc_connection.cpp">
+      <Filter>SDK</Filter>
+    </ClCompile>
+    <ClCompile Include="DiscordSDK\src\serialization.cpp">
+      <Filter>SDK</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="imgui-docking\imconfig.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui-docking\imgui.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui-docking\imgui_impl_dx9.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui-docking\imgui_impl_win32.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui-docking\imgui_internal.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui-docking\imstb_rectpack.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui-docking\imstb_textedit.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui-docking\imstb_truetype.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="main.h" />
+    <ClInclude Include="xorstr.hpp" />
+    <ClInclude Include="mem.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="SimpleIni.h" />
+    <ClInclude Include="Discord.h" />
+    <ClInclude Include="imgui_impl_dx11.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Settings.h" />
+    <ClInclude Include="leftlogo.h" />
+    <ClInclude Include="resource1.h" />
+    <ClInclude Include="api\auth.hpp">
+      <Filter>api</Filter>
+    </ClInclude>
+    <ClInclude Include="mix\md5.h">
+      <Filter>mix</Filter>
+    </ClInclude>
+    <ClInclude Include="mix\xor.h">
+      <Filter>mix</Filter>
+    </ClInclude>
+    <ClInclude Include="protect\anti_debugger.h">
+      <Filter>protect</Filter>
+    </ClInclude>
+    <ClInclude Include="protect\antidump.h">
+      <Filter>protect</Filter>
+    </ClInclude>
+    <ClInclude Include="protect\lazy.h">
+      <Filter>protect</Filter>
+    </ClInclude>
+    <ClInclude Include="protect\protectmain.h">
+      <Filter>protect</Filter>
+    </ClInclude>
+    <ClInclude Include="HxD.h" />
+    <ClInclude Include="termcolor.hpp">
+      <Filter>api</Filter>
+    </ClInclude>
+    <ClInclude Include="resource2.h" />
+    <ClInclude Include="DiscordSDK\src\backoff.h">
+      <Filter>SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="DiscordSDK\src\msg_queue.h">
+      <Filter>SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="DiscordSDK\src\rpc_connection.h">
+      <Filter>SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="DiscordSDK\src\serialization.h">
+      <Filter>SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="Roboto-Bold.h">
+      <Filter>FONT</Filter>
+    </ClInclude>
+    <ClInclude Include="Icons.h">
+      <Filter>FONT</Filter>
+    </ClInclude>
+    <ClInclude Include="awesome_light.h">
+      <Filter>FONT</Filter>
+    </ClInclude>
+    <ClInclude Include="awesome.h">
+      <Filter>FONT</Filter>
+    </ClInclude>
+    <ClInclude Include="img.h">
+      <Filter>FONT</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="imgui">
+      <UniqueIdentifier>{8cf77124-bebc-471d-acac-8b9b1ffc2a66}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="api">
+      <UniqueIdentifier>{d484b9e4-8c96-4b7b-865a-766b5d662837}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SDK">
+      <UniqueIdentifier>{b69a7ef1-59fb-4654-87cb-5be5fac2d056}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mix">
+      <UniqueIdentifier>{f07673f3-2c84-4138-a2b6-e737073bfcfd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="protect">
+      <UniqueIdentifier>{12980ee4-835e-489f-ba1c-037f7e87ce25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FONT">
+      <UniqueIdentifier>{971eb960-632a-4d29-a3fa-8d093012f542}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="REDFLAG BYPASS.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="REDFLAG-ICON.ico" />
+  </ItemGroup>
+</Project>
